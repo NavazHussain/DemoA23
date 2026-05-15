@@ -9,5 +9,6 @@ public class Demo1Test {
 	{
 		System.out.println("mango");
 		System.out.println("apple");
+		System.out.println("banana");
 	}
 }
